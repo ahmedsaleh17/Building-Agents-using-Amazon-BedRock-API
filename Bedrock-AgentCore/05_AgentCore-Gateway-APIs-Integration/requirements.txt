@@ -2,3 +2,4 @@ strands-agents
 strands-agents-tools
 bedrock-agentcore
 mcp
+mcp_proxy_for_aws
